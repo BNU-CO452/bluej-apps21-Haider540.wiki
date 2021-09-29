@@ -1,6 +1,5 @@
-Welcome to the bluej-apps21-Haider540 wiki!
-# Student Name: Home Page 
-## Student ID: {21900000}
+# Student Name: Haider Imam 
+## Student ID: {22130768}
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
