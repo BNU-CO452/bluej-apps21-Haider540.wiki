@@ -81,7 +81,7 @@ The tests can be completed using the BlueJ object-bench and some test code.  The
 The text file should be stored in the repository, and a link to that file added here.
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1]()     
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app212-grades/tests/test%201%20link%20grades.txt)     
 [Link to the Terminal Window Tests Stage 2]()
 
 ## Real Marking System
