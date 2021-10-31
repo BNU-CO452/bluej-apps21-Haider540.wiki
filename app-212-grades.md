@@ -93,7 +93,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 <em>To be Added by the student</em>
 
 1. there is no user interface yet.
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
+2. student not being able to do 5 modules yet.
+3. student automatically being enrolled onto the course (have to physically do it).
+4. 
 5. Feature/Improvement/Limitation
