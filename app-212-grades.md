@@ -95,5 +95,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. there is no user interface yet.
 2. student not being able to do 5 modules yet.
 3. student automatically being enrolled onto the course (have to physically do it).
-4. 
-5. Feature/Improvement/Limitation
+4. the application gives you a final grade.
+5. any student can be enrolled onto the course and given the marks for each module which gives you a final grade.
