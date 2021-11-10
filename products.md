@@ -51,7 +51,7 @@ Test your app by:-
 *to be replaced by the student*
 ![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
 
-*this image should be replaced by a screen shot taken by the student*
+https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app213-products/tests/stage%201%20screenshot.PNG
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
