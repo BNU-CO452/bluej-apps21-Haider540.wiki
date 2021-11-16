@@ -67,7 +67,7 @@ Test stage 2 of your app by:-
 <em>To be added by the student</em>
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app213-products/tests/stage%201%20code.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app213-products/tests/code%20stage%202.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
 ## Evaluation
@@ -78,4 +78,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 2. only done one at a time for example have to add them separately. 
 3. the products can only be on the app called bluej.
 4. there is unlimited items you can put onto it but this wont make sense as there is not unlimited space.
-5. Feature/Improvement/Limitation
+5. for it to show if the item is not being sold no more. 
