@@ -73,10 +73,9 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
+1. There is no price related to the product.
+2. only done one at a time for example have to add them separately. 
+3. the products can only be on the app called bluej.
+4. there is unlimited items you can put onto it but this wont make sense as there is not unlimited space.
 5. Feature/Improvement/Limitation
