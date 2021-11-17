@@ -76,7 +76,7 @@ Test stage 2 of your app by:-
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
 
-1. There is no price related to the product.
+1. only shows stock below whereas it should also show stock above so this is a improvement I can make.
 2. only done one at a time for example have to add them separately. 
 3. the products can only be on the app called bluej.
 4. there is unlimited items you can put onto it but this wont make sense as there is not unlimited space.
