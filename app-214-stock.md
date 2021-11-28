@@ -42,7 +42,8 @@ The first feature that is required by the user is to be offered a menu of choice
 2. **Remove** Product by ID
 2. **Print** all the products 
 3. **Quit** the application
-(https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app214-stock/tests/basic%20requirments.png)
+
+![IJ Image](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app214-stock/tests/basic%20requirments.png)
 
 ### Main Requirements
 
