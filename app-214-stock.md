@@ -83,7 +83,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
+| 01 | Print products | "print" | 10 Products printed |done as expected  | |
 | 02 | Quit App | "quit" | Application ends |  | |
 | 03 | Add Product | "add", new ID and name | Product added |  | |
 | 04 | Add Product | "add", existing ID | Error Message |  | |
