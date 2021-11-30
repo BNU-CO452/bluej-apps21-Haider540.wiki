@@ -102,8 +102,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. a method to add a ID number randomly instead of doing it yourself.
+2. a functions for it to be saved needs to be added.
+3. more than one system can use the program because it is not accessible on multiple systems.
+4. application not connected to a database meaning they all must be hard coded into it.
+5. not other method apart from the terminal text and no physical output method .
