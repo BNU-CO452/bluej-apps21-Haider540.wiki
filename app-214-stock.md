@@ -90,15 +90,15 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 05 | Remove Product | "remove", existing ID | Product Removed |done as expected  | |
 | 06 | Remove Product | "remove", non-existing ID | Error Message |done as expected  | |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |done as expected  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |done as expected  | |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |done as expected  | |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |done as expected  | |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |done as expected  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
 [Tests 1 to 6.txt](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app214-stock/tests/basic%20requirments.txt)   
-[Tests 7 to 11.txt]()   
+[Tests 7 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app214-stock/tests/the%20testing%20code.txt)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
