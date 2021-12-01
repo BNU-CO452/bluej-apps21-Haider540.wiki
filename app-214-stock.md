@@ -83,17 +83,17 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |done as expected  | |
-| 02 | Quit App | "quit" | Application ends |done as expected  | |
-| 03 | Add Product | "add", new ID and name | Product added |done as expected  | |
-| 04 | Add Product | "add", existing ID | Error Message |done as expected  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |done as expected  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |done as expected  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |done as expected  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |done as expected  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |done as expected  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |done as expected  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |done as expected  | |
+| 01 | Print products | "print" | 10 Products printed |done as expected  |it did what it was supposed to do |
+| 02 | Quit App | "quit" | Application ends |done as expected  |it did what it was supposed to do |
+| 03 | Add Product | "add", new ID and name | Product added |done as expected  |it did what it was supposed to do |
+| 04 | Add Product | "add", existing ID | Error Message |done as expected  |it did what it was supposed to do |
+| 05 | Remove Product | "remove", existing ID | Product Removed |done as expected  |it did what it was supposed to do |
+| 06 | Remove Product | "remove", non-existing ID | Error Message |done as expected  |it did what it was supposed to do |
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |done as expected  |it did what it was supposed to do |
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |done as expected  |it did what it was supposed to do |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |done as expected  |it did what it was supposed to do |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |done as expected  |it did what it was supposed to do |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |done as expected  |it did what it was supposed to do |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
