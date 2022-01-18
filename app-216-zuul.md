@@ -64,3 +64,9 @@ These walkthroughs should include*
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+1) allow the player to pick up the items.
+2) make the elevator go to other places instead of one.
+3) add another player to the game.
+4) add comments to the code so it is more simple.
+5) give ways in the game to make the health go lower quicker.
+
