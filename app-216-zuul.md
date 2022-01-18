@@ -4,9 +4,9 @@
 ## Description (10 Marks)
  
 
-Game: Sleepwalker
+Game: findjohn
 
-In the game the objective is to find the key which leads to the bedroom to access the bed for the player to sleep in. there will be many rooms for example Luis’s room which will be allocated down south and north will be johns rooms where the key will be located however to get into the room you will need a passcode which can be found in either the kitchen, living room, toilet, garden and the shed. The players room will be separate and isolated from the other rooms as only way to access it is by going south which is Luis’s room. When they have found the key which is the objective, they can go to the room unlock the door and go to sleep which means they win. However, there is a challenge as if they do not complete it in certain number of moves, they will lose, and the player won’t be able to complete the objective. There is a way to avoid this as if you are getting closer to the room the more moves the player will get. GOOD LUCK!!!
+In the game the objective is to walk around the university and the carpark and the more you walk around your health goes down by every step you take. The aim of the game is to get to 0 and this is when the game will end however there is lots of rooms but can only get into them with certain words in different rooms for example if you’re at the reception you can only go to the gym from the reception by going south. There are items which can be found to help you lower your health down but are very hard to find. GOOD LUCK!!!
 
    
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
