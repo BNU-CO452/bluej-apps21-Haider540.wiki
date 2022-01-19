@@ -60,7 +60,7 @@ These walkthroughs should include*
 7. Updating the player status and score
    
 ![Example Game](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app216-zuul/number1.JPG)
-(https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app216-zuul/number2.JPG)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app216-zuul/number2.JPG)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
