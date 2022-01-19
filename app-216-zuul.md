@@ -49,11 +49,11 @@ The design must be an extension of this basic design.
 | 02 | reception to theatre | "Go east"  | No exit message |  | |    
 | 03 | reception to car park | "Go south"  | Go where? message |  | | 
 | 04 | reception to toilet  | "Go west"  | Enter Slit |  | |
-| 05 | South from Valley  | "Go South"  | Enter Slit |  | |
-| 06 | South from Valley  | "Go South"  | Enter Slit |  | |
-| 07 | South from Valley  | "Go South"  | Enter Slit |  | |
-| 08 | South from Valley  | "Go South"  | Enter Slit |  | |
-| 09 | South from Valley  | "Go South"  | Enter Slit |  | |
+| 05 | kitchen to elevator | "Go left"  | Enter Slit |  | |
+| 06 | kitchen to gym  | "Go right"  | Enter Slit |  | |
+| 07 | quit  | "quit"  | Enter Slit |  | |
+| 08 | fire exit to gym  | "Go inside"  | Enter Slit |  | |
+| 09 | elevator | "Go west"  | Enter Slit |  | |
    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
