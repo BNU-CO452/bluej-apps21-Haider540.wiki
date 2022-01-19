@@ -45,9 +45,16 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | reception to gym  | "Go north" | Enter Slit |  | |    
+| 02 | reception to theatre | "Go east"  | No exit message |  | |    
+| 03 | reception to car park | "Go south"  | Go where? message |  | | 
+| 04 | reception to toilet  | "Go west"  | Enter Slit |  | |
+| 05 | South from Valley  | "Go South"  | Enter Slit |  | |
+| 06 | South from Valley  | "Go South"  | Enter Slit |  | |
+| 07 | South from Valley  | "Go South"  | Enter Slit |  | |
+| 08 | South from Valley  | "Go South"  | Enter Slit |  | |
+| 09 | South from Valley  | "Go South"  | Enter Slit |  | |
+   
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
