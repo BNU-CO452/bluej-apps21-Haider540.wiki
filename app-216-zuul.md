@@ -45,26 +45,26 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | reception to gym  | "Go north" | Enter Slit |  | |    
-| 02 | reception to theatre | "Go east"  | No exit message |  | |    
-| 03 | reception to car park | "Go south"  | Go where? message |  | | 
-| 04 | reception to toilet  | "Go west"  | Enter Slit |  | |
-| 05 | kitchen to elevator | "Go left"  | Enter Slit |  | |
-| 06 | kitchen to gym  | "Go right"  | Enter Slit |  | |
-| 07 | quit  | "quit"  | Enter Slit |  | |
-| 08 | fire exit to gym  | "Go inside"  | Enter Slit |  | |
-| 09 | elevator to reception  | "Go west"  | Enter Slit |  | |
-| 10 | prayer room to theatre  | "Go north"  | Enter Slit |  | |
-| 11 | prayer room to reception  | "Go east"  | Enter Slit |  | |
-| 12 | front desk to gym  | "Go left"  | Enter Slit |  | |
-| 13 | front desk to theatre  | "Go right"  | Enter Slit |  | |
-| 14 | toilet to kitchen  | "Go east"  | Enter Slit |  | |
-| 15 | theatre to reception  | "Go west"  | Enter Slit |  | |
-| 16 | gym to fire exit  | "Go fire exit"  | Enter Slit |  | |
-| 17 | gym to car park  | "Go south"  | Enter Slit |  | |
-| 18 | front desk to car park  | "Go left"  | Enter Slit |  | |
-| 19 | front desk to theatre  | "Go right"  | Enter Slit |  | |
-| 20 | pick up item  | "pick up"  | Enter Slit |  | |
+| 01 | reception to gym  | "Go north" | at gym |  | |    
+| 02 | reception to theatre | "Go east"  | at theatre |  | |    
+| 03 | reception to car park | "Go south"  | at car park |  | | 
+| 04 | reception to toilet  | "Go west"  | in the toilet |  | |
+| 05 | kitchen to elevator | "Go left"  | in the elevator |  | |
+| 06 | kitchen to gym  | "Go right"  | in the gym |  | |
+| 07 | quit  | "quit"  | quits the game |  | |
+| 08 | fire exit to gym  | "Go inside"  | in the gym |  | |
+| 09 | elevator to reception  | "Go west"  | at the reception |  | |
+| 10 | prayer room to theatre  | "Go north"  | at the theatre |  | |
+| 11 | prayer room to reception  | "Go east"  | at the reception |  | |
+| 12 | front desk to gym  | "Go left"  | at the gym |  | |
+| 13 | front desk to theatre  | "Go right"  | in the theatre |  | |
+| 14 | toilet to kitchen  | "Go east"  | in the kitchen |  | |
+| 15 | theatre to reception  | "Go west"  | at the reception |  | |
+| 16 | gym to fire exit  | "Go fire exit"  | at the fire exit |  | |
+| 17 | gym to car park  | "Go south"  | in the car park |  | |
+| 18 | front desk to car park  | "Go left"  | in the car park |  | |
+| 19 | front desk to theatre  | "Go right"  | at the theatre |  | |
+| 20 | pick up item  | "pick up"  | picks up vape |cannot find item  | |
    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
