@@ -53,7 +53,18 @@ The design must be an extension of this basic design.
 | 06 | kitchen to gym  | "Go right"  | Enter Slit |  | |
 | 07 | quit  | "quit"  | Enter Slit |  | |
 | 08 | fire exit to gym  | "Go inside"  | Enter Slit |  | |
-| 09 | elevator | "Go west"  | Enter Slit |  | |
+| 09 | elevator to reception  | "Go west"  | Enter Slit |  | |
+| 10 | prayer room to theatre  | "Go north"  | Enter Slit |  | |
+| 11 | prayer room to reception  | "Go east"  | Enter Slit |  | |
+| 12 | front desk to gym  | "Go left"  | Enter Slit |  | |
+| 13 | front desk to theatre  | "Go right"  | Enter Slit |  | |
+| 14 | toilet to kitchen  | "Go east"  | Enter Slit |  | |
+| 15 | theatre to reception  | "Go west"  | Enter Slit |  | |
+| 16 | gym to fire exit  | "Go fire exit"  | Enter Slit |  | |
+| 17 | gym to car park  | "Go south"  | Enter Slit |  | |
+| 18 | kitchen to gym  | "Go right"  | Enter Slit |  | |
+| 19 | kitchen to gym  | "Go right"  | Enter Slit |  | |
+| 20 | kitchen to gym  | "Go right"  | Enter Slit |  | |
    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
