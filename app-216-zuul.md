@@ -64,7 +64,7 @@ The design must be an extension of this basic design.
 | 17 | gym to car park  | "Go south"  | in the car park | in the car park |none  |
 | 18 | front desk to car park  | "Go left"  | in the car park | in the car park  |none  |
 | 19 | front desk to theatre  | "Go right"  | at the theatre |at the theatre  |none  |
-| 20 | pick up item  | "pick up"  | picks up vape |cannot find item  | |
+| 20 | pick up item  | "pick up"  | picks up vape |cannot find item  |the item cannot be found when the user enters the room. |
    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
