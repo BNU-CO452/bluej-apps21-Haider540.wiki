@@ -29,13 +29,15 @@ The game prototype must include the following new features:-
 ## Example of Game Requirements
 Out game will consist of 12 rooms based on the classic Calossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
 ### Item List
-1. Tennis racquet
-2. Ball can't be picked up without having a tennis racquet.
+1. vape
+2. drink
+3. keys
+4. book
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app216-zuul/class.png)  
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
