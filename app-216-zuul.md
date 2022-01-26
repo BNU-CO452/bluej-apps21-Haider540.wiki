@@ -20,10 +20,11 @@ You have been tasked with creating a new small version of Zuul to use as proof o
 For this purpose you game should contain a minimum of 8 rooms for individual programmers,  12 rooms for a team of two and 16 rooms for a team of 3.  
 The game prototype must include the following new features:-
 1. Add a Player object with energy and a score.
-2. A set of Items that the player can pick up and use (minimum of 3 individually, 5 teams of 2, 7 teams of 3)
+2. A set of Items that the player can pick up and use (drink, vape, keys and book)
 3. A Map object that contains a set of interconnected rooms
 4. An increased set of recognised command words (minimum of 4 individually, 6 teams of 2, 8 teams of 3)
 5. A clear single objective.
+6. allowing for the user to quit the game when typing quit.
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app216-zuul/chart.JPG)
 ## Example of Game Requirements
