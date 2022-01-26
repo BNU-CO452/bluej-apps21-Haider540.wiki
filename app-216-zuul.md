@@ -25,10 +25,10 @@ The game prototype must include the following new features:-
 4. An increased set of recognised command words (minimum of 4 individually, 6 teams of 2, 8 teams of 3)
 5. A clear single objective.
 6. allowing for the user to quit the game when typing quit.
-## Example Zuul Rooms
-![Zuul Starting Rooms](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app216-zuul/chart.JPG)
+## Example findjohn Rooms
+![findJohn Starting Rooms](https://github.com/BNU-CO452/bluej-apps21-Haider540/blob/master/app216-zuul/map1.JPG)
 ## Example of Game Requirements
-Out game will consist of 12 rooms based on the classic Calossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
+our game will consist of 9 rooms based on findJohn. this is a game where you have to find the player and the items in the room which will give you extra points to make you win the game. the items will be in different rooms and must find the items in order to progress.
 ### Item List
 1. vape
 2. drink
