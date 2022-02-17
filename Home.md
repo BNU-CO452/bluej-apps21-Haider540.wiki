@@ -11,7 +11,7 @@ A paragraph of your interests in computing and why you enrolled in your course
 ## CO452 Lesson : {Fri 13:00 Derek}
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-Haider540/wiki/app-211)   
 2. [App21-02-Grades](https://github.com/BNU-CO452/bluej-apps21-Haider540/wiki/app-212-grades)   
-3. [App21-03-Products]()
-4. [App21-04-Stock]()
+3. [App21-03-Products](https://github.com/Haider540/haider/wiki/App03:-Student-Marks)
+4. [App21-04-Stock](https://github.com/Haider540/haider/wiki/App04:-Social-Network---Inheritance)
 5. [App21-05-Songs]()
 5. [App21-06-Zuul]()
